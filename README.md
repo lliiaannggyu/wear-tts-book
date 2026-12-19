@@ -58,7 +58,7 @@ Compose for Wear OS (M3E) 技术栈与 TTS 听书模型做了适配：
 | [FredApps/wBooks](https://github.com/FredApps/wBooks) | GPL-3.0 | 圆屏安全边距（`WatchSafeArea`）的处理思路 |
 
 对应实现：`app/src/main/java/com/tengwear/ttsbookm3e/reader/Pagination.kt` 与
-`TextPager.kt`。MIT 与 GPL-3.0 兼容，本项目自身的 GPL-3.0 许可不变。
+`TextPager.kt`。上述第三方内容的许可各自保持不变；本项目其余代码以 AGPL-3.0 发布。
 
 ## 修复记录
 
@@ -75,7 +75,7 @@ Compose for Wear OS (M3E) 技术栈与 TTS 听书模型做了适配：
 
 ## 许可
 
-本项目以 **GNU General Public License v3.0 (GPL-3.0)** 发布。详情见 [LICENSE](LICENSE)。
+本项目以 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0）发布，详见 [LICENSE](LICENSE)。
 
 ## 隐私
 
